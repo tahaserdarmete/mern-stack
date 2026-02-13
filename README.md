@@ -1,6 +1,6 @@
 # MERN Stack Social App
 
-Post paylaşmayı sağlayan register ve login özellikli bulunan CRUD özelliklerine sahip basit bir fullstack bir projedir.
+A simple full-stack project with CRUD features, including registration and login capabilities for posting.
 
 ## 🚀 Features
 
@@ -30,6 +30,6 @@ Post paylaşmayı sağlayan register ve login özellikli bulunan CRUD özellikle
 
 ---
 
-## 📷 ScreenShot
+## 📷 Screenshot
 
 <img src="mern-stack.gif"/>
